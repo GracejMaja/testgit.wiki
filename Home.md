@@ -4,7 +4,7 @@ Laptop je spletna trgovina, katera ponuja prenosne računalnike znamk Lenovo in 
 ## ZAKAJ SMO BOLJŠI OD DRUGIH?
 Zavzemamo se za kakovostne in cenovno ugodne prenosne računalnike, katere smo tudi sami preiskusili, zato vam lahko zatrdimo, da so računalniki, ki jih ponujamo, eni izmed boljših v primernem cenovnem okvirju.
 
-## ZAKAJ IZBRATI TRGOVINO LAPTOP?
+### ZAKAJ IZBRATI TRGOVINO LAPTOP?
 * ponujamo kakovostne prenosne računalnike,
 * dostopna cena,
 * prijazno osebje, ki vam bo vedno pomagalo pri odločitvi,
